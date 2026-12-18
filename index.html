@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avis Magna</title>
+<meta name="description" content="Avis Magna, Unipessoal Lda. Contacto: info@avismagna.com">
+<link rel="canonical" href="https://avismagna.com/">
+<meta name="theme-color" content="#232122">
+
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:site_name" content="Avis Magna">
+<meta property="og:title" content="Avis Magna">
+<meta property="og:description" content="Contacto: info@avismagna.com">
+<meta property="og:url" content="https://avismagna.com/">
+<meta property="og:image" content="https://avismagna.com/partilha.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+  :root {
+    --carvao: #232122;
+    --branco: #F2EFEC;
+    --laranja: #FA572D;
+    --texto: "Avenir Next", Avenir, "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--carvao); color: var(--branco); }
+  body {
+    font-family: var(--texto);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .pagina {
+    position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 8vw;
+  }
+
+  /* AM a 8 % sobre carvao, a comecar a 20 % da largura, como no Fundo-AM-Escuro */
+  .am {
+    position: absolute;
+    left: 20%;
+    top: 15%;
+    width: 127vw;
+    max-width: none;
+    height: auto;
+    opacity: .08;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .conteudo { position: relative; }
+
+  .logo { margin: 0; line-height: 0; }
+  .logo img {
+    display: block;
+    width: clamp(220px, 32vw, 440px);
+    height: auto;
+    margin-left: calc(clamp(220px, 32vw, 440px) * -0.0226); /* compensa a margem do SVG */
+  }
+
+  .traco {
+    width: 48px;
+    height: 3px;
+    margin: clamp(28px, 4vw, 44px) 0 clamp(18px, 2.4vw, 26px);
+    background: var(--laranja);
+    border: 0;
+  }
+
+  .email {
+    font-size: clamp(16px, 1.5vw, 20px);
+    letter-spacing: .02em;
+    color: var(--branco);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(242, 239, 236, .3);
+    padding-bottom: 2px;
+    transition: color .15s, border-color .15s;
+  }
+  .email:hover { color: var(--laranja); border-bottom-color: var(--laranja); }
+  .email:focus-visible { outline: 2px solid var(--laranja); outline-offset: 4px; border-radius: 2px; }
+
+  .legal {
+    position: absolute;
+    left: 8vw;
+    right: 8vw;
+    bottom: 22px;
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.6;
+    letter-spacing: .01em;
+    color: rgba(242, 239, 236, .42);
+  }
+
+  @media (orientation: portrait) {
+    .am { left: -18%; top: 30%; width: 300vw; }
+  }
+  @media (max-height: 520px) {
+    .legal { position: static; margin-top: 48px; padding-bottom: 22px; }
+    .pagina { justify-content: flex-start; padding-top: 48px; }
+  }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <img class="am" src="am.svg" alt="" aria-hidden="true" width="517" height="240">
+
+  <main class="conteudo">
+    <h1 class="logo"><img src="logo.svg" alt="Avis Magna" width="1064" height="244"></h1>
+    <hr class="traco">
+    <a class="email" href="mailto:info@avismagna.com">info@avismagna.com</a>
+  </main>
+
+  <p class="legal">
+    AVIS MAGNA, UNIPESSOAL LDA · Sociedade unipessoal por quotas ·
+    Sede: Praceta Hermínia Silva, 3, 3.º Direito, 2675-553 Odivelas ·
+    Matriculada na Conservatória do Registo Comercial de Santiago do Cacém ·
+    NIPC e n.º de matrícula 519779886 · Capital social 1 €
+  </p>
+</div>
+</body>
+</html>
